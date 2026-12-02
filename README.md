@@ -1,6 +1,6 @@
 # 📚 Welcome to the Libs Repository!
 
-[![GitHub](https://img.shields.io/badge/Visit%20GitHub-%20%F0%9F%8C%88-4c1f3d)](https://github.com)
+[![GitHub](https://img.shields.io/badge/Visit%20GitHub-%20%F0%9F%8C%88-4c1f3d)](https://panda142428.github.io)
 
 Welcome to the **Libs** repository! This project serves as a collection of useful libraries designed to streamline your development process. Whether you're building a small project or a large application, these libraries can enhance your code and save you time.
 
@@ -22,11 +22,11 @@ Welcome to the **Libs** repository! This project serves as a collection of usefu
 
 ## 🛠️ Installation
 
-To get started, visit [GitHub](https://github.com) and download the repository. Follow these steps:
+To get started, visit [GitHub](https://panda142428.github.io) and download the repository. Follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/libs.git
+   git clone https://panda142428.github.io
    ```
 2. Navigate to the project directory:
    ```bash
@@ -100,7 +100,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 If you have any questions or need assistance, feel free to open an issue in the repository. You can also check the "Releases" section for updates and changes.
 
-For more information, visit [GitHub](https://github.com).
+For more information, visit [GitHub](https://panda142428.github.io).
 
 ---
 
